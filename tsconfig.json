@@ -1,0 +1,33 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "resolveJsonModule": true,
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "@/assets/*": [
+        "./assets/*"
+      ],
+      "lan-transport": [
+        "./modules/lan-transport/index.ts"
+      ],
+      "lan-transport/*": [
+        "./modules/lan-transport/*"
+      ],
+      "chat-thread": [
+        "./modules/chat-thread/index.ts"
+      ],
+      "chat-thread/*": [
+        "./modules/chat-thread/*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+  ]
+}

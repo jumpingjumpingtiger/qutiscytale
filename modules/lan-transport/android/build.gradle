@@ -1,0 +1,99 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'expo.modules.lantransport'
+version = '0.1.0'
+
+android {
+  namespace "expo.modules.lantransport"
+  defaultConfig {
+    versionCode 1
+    versionName "0.1.0"
+    consumerProguardFiles "consumer-rules.pro"
+  }
+  lintOptions {
+    abortOnError false
+  }
+}
+
+/**
+ * Kwik 0.11 Android patches:
+ * 1) Strip MemoryWatcher (JMX / java.lang.management — missing on Android);
+ *    replaced by stub at src/.../tech/kwik/core/util/MemoryWatcher.kt.
+ * 2) Rewrite Duration.toSeconds() -> getSeconds() in ServerConnectorImpl
+ *    (toSeconds requires API 31; Mi11 is API 30).
+ */
+configurations {
+  kwikIncoming {
+    transitive = false
+  }
+}
+
+dependencies {
+  kwikIncoming("tech.kwik:kwik:0.11")
+}
+
+def kwikWorkDir = layout.buildDirectory.dir("generated/kwik/work")
+def kwikPatchScript = file("scripts/patch_kwik_duration.py")
+
+def unpackKwik =
+  tasks.register("unpackKwikForAndroid", Sync) {
+    dependsOn configurations.kwikIncoming
+    from({ zipTree(configurations.kwikIncoming.singleFile) }) {
+      exclude "tech/kwik/core/util/MemoryWatcher.class"
+      exclude "tech/kwik/core/util/MemoryWatcher\$*.class"
+    }
+    into kwikWorkDir
+  }
+
+def patchKwikDuration =
+  tasks.register("patchKwikDuration", Exec) {
+    dependsOn unpackKwik
+    workingDir = projectDir
+    commandLine(
+      "python3",
+      kwikPatchScript.absolutePath,
+      new File(kwikWorkDir.get().asFile, "tech/kwik/core/server/impl/ServerConnectorImpl.class").absolutePath,
+    )
+    inputs.file(kwikPatchScript)
+    inputs.dir(kwikWorkDir)
+    outputs.file(
+      new File(kwikWorkDir.get().asFile, "tech/kwik/core/server/impl/ServerConnectorImpl.class"),
+    )
+  }
+
+def prepareKwikAndroidJar =
+  tasks.register("prepareKwikAndroidJar", Jar) {
+    dependsOn patchKwikDuration
+    archiveFileName = "kwik-0.11-android.jar"
+    destinationDirectory = layout.buildDirectory.dir("generated/kwik")
+    from(kwikWorkDir)
+  }
+
+dependencies {
+  // Ed25519 verify for signed UDP presence heartbeats (agent.14 §3.3/§4.4).
+  // Version pinned to match expo-updates' bcutil-jdk15to18 to avoid resolution conflicts.
+  implementation("org.bouncycastle:bcprov-jdk15to18:1.81")
+  testImplementation("junit:junit:4.13.2")
+  testImplementation("org.json:json:20240303")
+  // X.509 builders + agent.30 attestation ASN.1 parse.
+  implementation("org.bouncycastle:bcpkix-jdk15to18:1.81")
+  implementation("androidx.core:core:1.15.0")
+  // agent.30 Phase B — opportunistic Play Integrity (skip when unavailable).
+  implementation("com.google.android.play:integrity:1.4.0")
+  implementation("com.google.android.gms:play-services-base:18.5.0")
+  // agent.27 — patched Kwik. TaskProvider gives Gradle the output + task dependency.
+  implementation(files(prepareKwikAndroidJar))
+  // Transitives of tech.kwik:kwik:0.11 (not pulled via files()).
+  implementation("tech.kwik:agent15:3.3")
+  implementation("at.favre.lib:hkdf:2.0.0")
+  implementation("com.io7m.repackage.io.whitfin:io.whitfin.siphash:2.0.1")
+}
+
+afterEvaluate {
+  tasks.matching { it.name == "preBuild" || it.name.startsWith("compile") }.configureEach {
+    dependsOn(prepareKwikAndroidJar)
+  }
+}

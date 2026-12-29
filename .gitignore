@@ -1,0 +1,103 @@
+# Learn more: https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native (CNG / prebuild)
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.keystore
+
+# generated native folders
+/ios
+/android
+
+# Metro
+.metro-health-check*
+
+# debug / logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+pnpm-debug.*
+*.log
+
+# macOS / Windows / Linux
+.DS_Store
+.DS_Store?
+Thumbs.db
+Desktop.ini
+*.pem
+*.swp
+*~
+
+# local env / secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# typescript
+*.tsbuildinfo
+/src/utils/anchor-build.generated.ts
+
+# testing / coverage
+coverage/
+.nyc_output/
+
+# IDE / editors
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# EAS / Expo credentials
+credentials.json
+google-services.json
+GoogleService-Info.plist
+
+# local module build artifacts
+modules/**/android/build/
+modules/**/android/.gradle/
+modules/**/ios/build/
+modules/**/*.xcworkspace/xcuserdata/
+modules/**/*.xcodeproj/xcuserdata/
+modules/**/*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# caches
+.cache/
+.turbo/
+.parcel-cache/
+*.eslintcache
+
+# EAS local build artifacts
+/build-*.apk
+/build-*.aab
+/build-*.ipa
+
+# agent
+agent/
+
+docs/
