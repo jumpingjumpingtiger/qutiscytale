@@ -1,0 +1,63 @@
+const keys = 'navArch navPrinciples navGuide source badge title lead start watch signal archTitle archIntro layer1 layer1d layer2 layer2d layer3 layer3d layer4 layer4d howTitle howIntro step1 step2 step3 step4 detail1 detail2 detail3 detail4 guideTitle guideIntro card1 card2 card3 body1 body2 body3 videoTitle videoIntro license chats discover contacts groups me search hello reply message online'.split(' ');
+const copy = {
+en: [
+'Architecture','How it works','Guide','Source code','LAN-FIRST MESSAGING','Messaging, closer to you.','Discover people and groups nearby, exchange messages and share files across a local network.','Explore the guide','Watch the demo','Local network','Built in layers','The interface, message logic and transport have separate responsibilities.','Android interface','Native chat and navigation, with Expo and React Native integration.','Application logic','Conversations, local storage, message state and encryption envelopes.','LAN transport','Peer discovery, QUIC sessions and file transfer.','Local network','Devices communicate when network reachability and permissions allow.','From discovery to delivery','A simplified view of a private message on a reachable local network.','Discover','Establish','Encrypt','Deliver','Devices advertise and discover nearby identities and groups.','Peers establish a connection and verify the relevant identity information.','The application seals message content for the recipient before sending.','The receiver processes the message; acknowledgements update delivery state.','Get started','Three steps to explore the app.','Create an identity','Find a peer','Send a message','Set up your identity and allow the permissions needed for local discovery.','Open Discover on the same reachable network. Add a person or join a group.','Open a conversation to send text or attachments. Check the message status for delivery.','A local message, step by step','Play this illustrated walkthrough of discovery, encrypted transfer and delivery. Captions are available in six languages.','Licensing','Chats','Discover','Contacts','Groups','Me','Search','Hello nearby!','Hi!','Message','Online'
+],
+zh: [
+'技术架构','工作原理','使用指南','源代码','局域网优先通信','让消息离你更近。','在局域网中发现附近的人和群组，交换消息并分享文件。','查看指南','观看演示','局域网','分层架构','界面、消息逻辑与传输各自负责不同任务。','Android 界面','原生聊天与导航，结合 Expo 和 React Native。','应用逻辑','会话、本地存储、消息状态与加密封装。','局域网传输','设备发现、QUIC 会话与文件传输。','本地网络','设备在网络可达且权限允许时通信。','从发现到送达','以下以可达局域网中的私聊消息为例。','发现','建立连接','加密','送达','设备广播并发现附近的身份和群组。','双方建立连接并验证相关身份信息。','应用在发送前为接收方加密消息内容。','接收方处理消息，回执更新送达状态。','开始使用','通过三个步骤体验应用。','创建身份','寻找伙伴','发送消息','设置身份并授予局域网发现所需的权限。','在可达的同一网络打开发现，添加联系人或加入群组。','打开会话发送文字或附件，通过状态查看送达情况。','一条局域网消息的旅程','播放发现、加密传输和送达的图解演示，提供六种语言字幕。','许可证','聊天','发现','联系人','群组','我','搜索','你好，附近的朋友！','你好！','消息','在线'
+],
+es: [
+'Arquitectura','Funcionamiento','Guía','Código fuente','MENSAJERÍA EN RED LOCAL','Mensajes más cerca de ti.','Descubre personas y grupos cercanos, intercambia mensajes y comparte archivos en una red local.','Explorar la guía','Ver demostración','Red local','Una arquitectura por capas','La interfaz, la lógica de mensajes y el transporte tienen responsabilidades distintas.','Interfaz Android','Chat y navegación nativos con integración de Expo y React Native.','Lógica de aplicación','Conversaciones, almacenamiento local, estados y cifrado.','Transporte LAN','Descubrimiento, sesiones QUIC y transferencia de archivos.','Red local','Los dispositivos se comunican si la red y los permisos lo permiten.','Del descubrimiento a la entrega','Vista simplificada de un mensaje privado en una red local accesible.','Descubrir','Conectar','Cifrar','Entregar','Los dispositivos anuncian y descubren identidades y grupos cercanos.','Los pares conectan y verifican la información de identidad.','La aplicación cifra el contenido para el destinatario antes de enviarlo.','El receptor procesa el mensaje y los acuses actualizan su estado.','Primeros pasos','Explora la aplicación en tres pasos.','Crea una identidad','Encuentra a alguien','Envía un mensaje','Configura tu identidad y concede los permisos de descubrimiento local.','Abre Descubrir en la misma red accesible. Añade un contacto o únete a un grupo.','Abre una conversación para enviar texto o archivos y consulta su estado.','Un mensaje local paso a paso','Reproduce esta guía ilustrada de descubrimiento, transferencia cifrada y entrega. Hay subtítulos en seis idiomas.','Licencia','Chats','Descubrir','Contactos','Grupos','Yo','Buscar','¡Hola!','¡Hola!','Mensaje','En línea'
+],
+fr: [
+'Architecture','Fonctionnement','Guide','Code source','MESSAGERIE SUR RÉSEAU LOCAL','Des messages plus proches.','Découvrez les personnes et groupes proches, échangez des messages et partagez des fichiers sur le réseau local.','Explorer le guide','Voir la démo','Réseau local','Une architecture en couches','L’interface, la logique des messages et le transport ont des rôles distincts.','Interface Android','Chat et navigation natifs intégrés à Expo et React Native.','Logique applicative','Conversations, stockage local, états et chiffrement des messages.','Transport LAN','Découverte, sessions QUIC et transfert de fichiers.','Réseau local','Les appareils communiquent si le réseau et les autorisations le permettent.','De la découverte à la livraison','Vue simplifiée d’un message privé sur un réseau local accessible.','Découvrir','Connecter','Chiffrer','Livrer','Les appareils annoncent et découvrent les identités et groupes proches.','Les pairs établissent une connexion et vérifient les informations d’identité.','L’application chiffre le contenu pour le destinataire avant l’envoi.','Le destinataire traite le message et les accusés actualisent son état.','Premiers pas','Découvrez l’application en trois étapes.','Créer une identité','Trouver un contact','Envoyer un message','Configurez votre identité et autorisez la découverte locale.','Ouvrez Découvrir sur le même réseau accessible. Ajoutez un contact ou rejoignez un groupe.','Ouvrez une conversation pour envoyer du texte ou des fichiers et consulter leur état.','Un message local étape par étape','Une démonstration illustrée de la découverte, du transfert chiffré et de la livraison, sous-titrée en six langues.','Licence','Chats','Découvrir','Contacts','Groupes','Moi','Rechercher','Bonjour !','Salut !','Message','En ligne'
+],
+ru: [
+'Архитектура','Принцип работы','Руководство','Исходный код','ОБЩЕНИЕ В ЛОКАЛЬНОЙ СЕТИ','Сообщения ближе к вам.','Находите людей и группы поблизости, обменивайтесь сообщениями и файлами в локальной сети.','Открыть руководство','Смотреть демо','Локальная сеть','Многоуровневая архитектура','Интерфейс, логика сообщений и транспорт выполняют разные задачи.','Интерфейс Android','Нативный чат и навигация с интеграцией Expo и React Native.','Логика приложения','Диалоги, локальное хранение, состояния и шифрование сообщений.','Транспорт LAN','Обнаружение устройств, сеансы QUIC и передача файлов.','Локальная сеть','Устройства общаются при доступной сети и наличии разрешений.','От обнаружения до доставки','Упрощённый пример личного сообщения в доступной локальной сети.','Обнаружить','Соединить','Зашифровать','Доставить','Устройства объявляют и находят ближайшие профили и группы.','Устройства соединяются и проверяют данные идентификации.','Приложение шифрует содержимое для получателя перед отправкой.','Получатель обрабатывает сообщение, а подтверждения обновляют статус.','Первые шаги','Три шага для знакомства с приложением.','Создайте профиль','Найдите собеседника','Отправьте сообщение','Настройте профиль и разрешите локальное обнаружение.','Откройте поиск в доступной сети. Добавьте контакт или вступите в группу.','Откройте диалог, отправьте текст или файл и проверьте статус доставки.','Путь локального сообщения','Посмотрите схему обнаружения, зашифрованной передачи и доставки с субтитрами на шести языках.','Лицензия','Чаты','Поиск','Контакты','Группы','Я','Найти','Привет!','Здравствуйте!','Сообщение','В сети'
+],
+ar: [
+'البنية التقنية','آلية العمل','الدليل','المصدر','مراسلة عبر الشبكة المحلية','رسائل أقرب إليك.','اكتشف الأشخاص والمجموعات القريبة وتبادل الرسائل والملفات عبر الشبكة المحلية.','استكشف الدليل','شاهد العرض','الشبكة المحلية','بنية متعددة الطبقات','للواجهة ومنطق الرسائل والنقل مسؤوليات منفصلة.','واجهة أندرويد','دردشة وتنقل أصليان مع تكامل Expo وReact Native.','منطق التطبيق','المحادثات والتخزين المحلي وحالات الرسائل والتشفير.','نقل LAN','اكتشاف الأجهزة وجلسات QUIC ونقل الملفات.','الشبكة المحلية','تتواصل الأجهزة عندما تسمح الشبكة والأذونات بذلك.','من الاكتشاف إلى التسليم','مثال مبسط لرسالة خاصة عبر شبكة محلية يمكن الوصول إليها.','اكتشف','اتصل','شفّر','سلّم','تعلن الأجهزة عن الهويات والمجموعات القريبة وتكتشفها.','تنشئ الأجهزة اتصالاً وتتحقق من معلومات الهوية المعنية.','يشفّر التطبيق محتوى الرسالة للمستلم قبل الإرسال.','يعالج المستلم الرسالة وتحدّث إشعارات الاستلام حالة التسليم.','ابدأ الاستخدام','ثلاث خطوات لاستكشاف التطبيق.','أنشئ هوية','اعثر على شخص','أرسل رسالة','أعدّ هويتك وامنح أذونات الاكتشاف المحلي.','افتح الاكتشاف على الشبكة المتاحة نفسها وأضف شخصاً أو انضم إلى مجموعة.','افتح محادثة لإرسال نص أو ملفات وتحقق من حالة التسليم.','رحلة رسالة محلية','شاهد شرحاً مصوراً للاكتشاف والنقل المشفر والتسليم مع ترجمة بست لغات.','الترخيص','المحادثات','اكتشف','جهات الاتصال','المجموعات','أنا','بحث','مرحباً!','أهلاً!','رسالة','متصل'
+]};
+const strings = Object.fromEntries(Object.entries(copy).map(([lang,values]) => {
+ if(values.length !== keys.length) throw Error(lang+' translation count '+values.length+' / '+keys.length);
+ return [lang,Object.fromEntries(keys.map((k,i)=>[k,values[i]]))];
+}));
+let lang='en', tab=0, step=0, openChat=null, t=strings.en;
+const tabs=['chats','discover','contacts','groups','me'], icons=['▤','◎','♙','♧','◉'];
+function element(tag, cls, text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e}
+function renderPhone(){
+ const box=document.getElementById('phoneContent'), bar=document.getElementById('phoneTabs');box.replaceChildren();bar.replaceChildren();
+ if(openChat){
+  const back=element('button','mock-back','‹  '+openChat);back.onclick=()=>{openChat=null;renderPhone()};
+  box.append(back,element('div','mock-bubble',t.hello),element('div','mock-bubble mine',t.reply),element('div','mock-input',t.message+'  ➤'));
+  bar.hidden=true;return;
+ }
+ bar.hidden=false;
+ box.append(element('div','phone-heading',t[tabs[tab]]));
+ if(tab===1) box.append(element('div','mock-radar','◎'));
+ if(tab===0 || tab===2 || tab===3){
+  box.append(element('div','mock-search',t.search));
+  const names=tab===3?['Newgroup','Plaza','Field notes']:['Alex','Sam','Newgroup'];
+  names.forEach((n,i)=>{const row=element('button','mock-row');row.append(element('span','avatar',n[0]));const label=element('div');label.append(element('strong','',n),element('small','',i===0?t.online:t.message));row.append(label);row.onclick=()=>{openChat=n;renderPhone()};box.append(row)});
+ }else if(tab===1){box.append(element('div','mock-row',t.online))}else{box.append(element('div','mock-row','◉  Alex'))}
+ tabs.forEach((key,i)=>{const b=element('button',i===tab?'active':'',icons[i]);b.setAttribute('aria-label',t[key]);b.title=t[key];b.onclick=()=>{tab=i;openChat=null;renderPhone()};bar.append(b)});
+}
+function renderStep(){
+ const nav=document.getElementById('steps');nav.replaceChildren();
+ for(let i=0;i<4;i++){const b=element('button',i===step?'active':'',String(i+1).padStart(2,'0')+'  '+t['step'+(i+1)]);b.setAttribute('aria-pressed',i===step);b.onclick=()=>{step=i;renderStep()};nav.append(b)}
+ document.getElementById('stepTitle').textContent=t['step'+(step+1)];
+ document.getElementById('stepText').textContent=t['detail'+(step+1)];
+}
+function render(){
+ t=strings[lang];document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+ document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);
+ const cards=document.getElementById('guideCards');cards.replaceChildren();
+ ['◉','◎','➜'].forEach((icon,i)=>{const c=element('article','guide-card');c.append(element('span','guide-icon',icon),element('h3','',t['card'+(i+1)]),element('p','',t['body'+(i+1)]));cards.append(c)});
+ renderPhone();renderStep();
+ const video=document.querySelector('video');
+ if(video.textTracks) Array.from(video.textTracks).forEach(track=>{track.mode=track.language===lang?'showing':'disabled'});
+}
+const select=document.getElementById('language');
+select.addEventListener('change',()=>{lang=select.value;try{localStorage.setItem('qutiscytale-language',lang)}catch{}render()});
+try{const saved=localStorage.getItem('qutiscytale-language');if(saved in strings){lang=saved;select.value=lang}}catch{}
+render();

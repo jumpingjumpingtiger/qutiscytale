@@ -1,0 +1,14 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+Devices advertise and discover nearby identities and groups.
+
+00:00:03.000 --> 00:00:06.000
+Peers establish a connection and verify the relevant identity information.
+
+00:00:06.000 --> 00:00:09.000
+The application seals message content for the recipient before sending.
+
+00:00:09.000 --> 00:00:12.000
+The receiver processes the message; acknowledgements update delivery state.
+

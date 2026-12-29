@@ -1,2 +1,78 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>404 — Qutiscytale</title></head><body><h1>404</h1><p>Page not found.</p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101c32">
+<title>Qutiscytale — LAN messaging</title>
+<link rel="icon" href="site/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site/site.css">
+<script defer src="site/site.js"></script>
+</head>
+<body>
+<header class="header">
+ <div class="nav wrap">
+  <a class="brand" href="#home"><img src="site/mark.svg" alt="">Qutiscytale</a>
+  <nav aria-label="Main"><a href="#architecture" data-t="navArch">Architecture</a><a href="#principles" data-t="navPrinciples">How it works</a><a href="#guide" data-t="navGuide">Guide</a></nav>
+  <div class="nav-tools"><select id="language" aria-label="Language"><option value="en">English</option><option value="zh">中文</option><option value="es">Español</option><option value="fr">Français</option><option value="ru">Русский</option><option value="ar">العربية</option></select><a class="repo" href="https://github.com/jumpingjumpingtiger/qutiscytale" data-t="source">Source code</a></div>
+ </div>
+</header>
+<main id="home">
+<section class="hero">
+ <div class="hero-grid wrap">
+  <div class="hero-copy">
+   <div class="eyebrow"><i></i><span data-t="badge">LAN-FIRST MESSAGING</span></div>
+   <h1 data-t="title">Messaging, closer to you.</h1>
+   <p class="lead" data-t="lead">Discover people and groups nearby, exchange messages and share files across a local network.</p>
+   <div class="actions"><a class="primary" href="#guide" data-t="start">Explore the guide</a><a class="secondary" href="#demo"><span aria-hidden="true">▷</span> <span data-t="watch">Watch the demo</span></a></div>
+   <div class="tags"><span>Android</span><span>LAN</span><span>QUIC</span><span>Open source</span></div>
+  </div>
+  <div class="showcase">
+   <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+   <div class="phone" aria-label="Illustrative app interface">
+    <div class="camera"></div>
+    <div class="phone-status"><span>9:41</span><span>▮▮▮ ◒ ▰</span></div>
+    <div class="phone-content" id="phoneContent"></div>
+    <div class="phone-tabs" id="phoneTabs"></div>
+    <div class="phone-home"></div>
+   </div>
+   <div class="signal"><span class="signal-dot"></span><span data-t="signal">Local network</span></div>
+  </div>
+ </div>
+</section>
+<section class="section wrap" id="architecture">
+ <div class="section-head"><span class="kicker">01 / <span data-t="navArch">Architecture</span></span><h2 data-t="archTitle">Built in layers</h2><p data-t="archIntro">The interface, message logic and transport have separate responsibilities.</p></div>
+ <div class="architecture" role="img" aria-label="Architecture diagram: interface, application, transport, local network">
+  <div class="layer"><span class="layer-icon">▤</span><div><strong data-t="layer1">Android interface</strong><small data-t="layer1d">Native chat and navigation, with Expo and React Native integration.</small></div></div>
+  <div class="connector">↓</div>
+  <div class="layer"><span class="layer-icon">◇</span><div><strong data-t="layer2">Application logic</strong><small data-t="layer2d">Conversations, local storage, message state and encryption envelopes.</small></div></div>
+  <div class="connector">↓</div>
+  <div class="layer"><span class="layer-icon">⇄</span><div><strong data-t="layer3">LAN transport</strong><small data-t="layer3d">Peer discovery, QUIC sessions and file transfer.</small></div></div>
+  <div class="connector">↔</div>
+  <div class="layer network"><span class="layer-icon">◎</span><div><strong data-t="layer4">Local network</strong><small data-t="layer4d">Devices communicate when network reachability and permissions allow.</small></div></div>
+ </div>
+</section>
+<section class="principles" id="principles"><div class="wrap section">
+ <div class="section-head"><span class="kicker">02 / <span data-t="navPrinciples">How it works</span></span><h2 data-t="howTitle">From discovery to delivery</h2><p data-t="howIntro">A simplified view of a private message on a reachable local network.</p></div>
+ <div class="steps" id="steps"></div>
+ <div class="step-detail"><div class="packet-art" aria-hidden="true"><span class="device">▣</span><span class="packet-line"><i></i></span><span class="device">▣</span></div><div><h3 id="stepTitle"></h3><p id="stepText"></p></div></div>
+</div></section>
+<section class="section wrap" id="guide">
+ <div class="section-head"><span class="kicker">03 / <span data-t="navGuide">Guide</span></span><h2 data-t="guideTitle">Get started</h2><p data-t="guideIntro">Three steps to explore the app.</p></div>
+ <div class="guide-grid" id="guideCards"></div>
+</section>
+<section class="demo" id="demo"><div class="wrap demo-grid section">
+ <div class="section-head"><span class="kicker">04 / <span data-t="watch">Watch the demo</span></span><h2 data-t="videoTitle">A local message, step by step</h2><p data-t="videoIntro">Play this illustrated walkthrough of discovery, encrypted transfer and delivery. Captions are available in six languages.</p></div>
+ <video controls preload="metadata" poster="site/poster.svg" playsinline>
+  <source src="site/lan-walkthrough.mp4" type="video/mp4">
+  <track kind="subtitles" src="site/en.vtt" srclang="en" label="English" default>
+  <track kind="subtitles" src="site/zh.vtt" srclang="zh" label="中文">
+  <track kind="subtitles" src="site/es.vtt" srclang="es" label="Español">
+  <track kind="subtitles" src="site/fr.vtt" srclang="fr" label="Français">
+  <track kind="subtitles" src="site/ru.vtt" srclang="ru" label="Русский">
+  <track kind="subtitles" src="site/ar.vtt" srclang="ar" label="العربية">
+ </video>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap"><a class="brand" href="#home"><img src="site/mark.svg" alt="">Qutiscytale</a><a href="https://github.com/jumpingjumpingtiger/qutiscytale/blob/main/LICENSING.md" data-t="license">Licensing</a></div></footer>
+</body></html>

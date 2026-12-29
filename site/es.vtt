@@ -1,0 +1,14 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+Los dispositivos anuncian y descubren identidades y grupos cercanos.
+
+00:00:03.000 --> 00:00:06.000
+Los pares conectan y verifican la información de identidad.
+
+00:00:06.000 --> 00:00:09.000
+La aplicación cifra el contenido para el destinatario antes de enviarlo.
+
+00:00:09.000 --> 00:00:12.000
+El receptor procesa el mensaje y los acuses actualizan su estado.
+
