@@ -49,7 +49,7 @@ function renderStep(){
  document.getElementById('stepText').textContent=t['detail'+(step+1)];
 }
 function render(){
- t=strings[lang];document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+ t=strings[lang];document.getElementById('cryptoLink').textContent=({en:'Security',zh:'加密与通信',es:'Seguridad',fr:'Sécurité',ru:'Безопасность',ar:'الأمان'})[lang];document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);
  const cards=document.getElementById('guideCards');cards.replaceChildren();
  ['◉','◎','➜'].forEach((icon,i)=>{const c=element('article','guide-card');c.append(element('span','guide-icon',icon),element('h3','',t['card'+(i+1)]),element('p','',t['body'+(i+1)]));cards.append(c)});
