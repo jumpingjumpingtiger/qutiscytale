@@ -64,3 +64,24 @@
 .lab-events{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .lab-events button{font:600 12px ui-monospace,SFMono-Regular,Consolas,monospace;color:#24536b;background:#e6f1f6;border:1px solid #c4dce6;border-radius:20px;padding:7px 11px}
 .lab-events button[aria-pressed=true]{background:#173654;color:#fff;border-color:#173654}
+/* The illustrated story is the primary experience. Protocol bytes stay in the reference. */
+.hero-story{font-size:clamp(17px,2vw,22px);color:#c6d8e9;line-height:1.5;max-width:660px}
+.crypto-hero{padding:46px 0 42px}
+.crypto-hero h1{margin-bottom:14px}
+.lab-events{display:none}
+.lab-stage{background:radial-gradient(ellipse at 50% 30%,#234b64,#101c32 80%)}
+#lab-svg{min-height:0}
+.lab-node .node-box{transition:stroke .2s,stroke-width .2s}
+.lab-node.selected .node-box{stroke:#76e1d1;stroke-width:3;filter:drop-shadow(0 0 7px #76e1d155)}
+.lab-node:hover .node-box{stroke:#b8fff1;stroke-width:3}
+.lab-svg-label{font-size:16px}
+.lab-progress{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px}
+.lab-progress button{font:600 12px system-ui,sans-serif;line-height:1.3;border-radius:12px;min-height:48px;padding:6px;overflow-wrap:anywhere}
+.lab-inspect{background:#e6f3f0;margin-top:12px}
+.lab-heading h2{font-size:clamp(30px,4vw,48px)}
+.reference{padding-block:12px 44px}
+.reference>details{border-top:1px solid var(--line)}
+.reference summary{cursor:pointer;font-size:16px;font-weight:700;color:var(--muted);padding:18px 0}
+.reference .protocol-layout{width:100%;padding-block:6px 18px}
+@media(max-width:850px){.lab-progress{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.crypto-hero{padding:30px 0}.lab{padding-top:22px}.lab-stage{border-radius:18px}}

@@ -8,6 +8,32 @@
     ru:['Интерактивная схема','Исследуйте соединение','Воспроизвести','Пауза','Повторить','Назад','Далее','Выберите компонент.'],
     ar:['محاكاة تفاعلية','استكشف الاتصال','تشغيل التسلسل','إيقاف مؤقت','إعادة','السابق','التالي','اختر مكوناً.']
   };
+  const stories={
+    en:['Create an identity','Enter the network','Find nearby devices','Open a connection','Verify each other','Stay in touch','Check group access','Agree on keys','Send a message'],
+    zh:['创建身份','进入局域网','发现附近设备','建立连接','互相验证','保持在线','检查群权限','建立密钥','发送消息'],
+    es:['Crear identidad','Entrar en la red','Encontrar dispositivos','Abrir conexión','Verificar identidad','Mantener conexión','Acceso al grupo','Acordar claves','Enviar mensaje'],
+    fr:['Créer une identité','Rejoindre le réseau','Trouver les appareils','Ouvrir la connexion','Vérifier les pairs','Rester connecté','Vérifier le groupe','Convenir des clés','Envoyer un message'],
+    ru:['Создать профиль','Войти в сеть','Найти устройства','Открыть соединение','Проверить друг друга','Оставаться на связи','Проверить группу','Согласовать ключи','Отправить сообщение'],
+    ar:['إنشاء هوية','دخول الشبكة','اكتشاف الأجهزة','فتح اتصال','التحقق المتبادل','البقاء متصلاً','فحص المجموعة','اتفاق المفاتيح','إرسال رسالة']
+  };
+  const storiesIntro={
+    en:'Follow the journey. Select any illustration to learn what happens.',
+    zh:'跟随动画观察过程，点击图中组件了解发生了什么。',
+    es:'Sigue el recorrido y selecciona una ilustración para explorarla.',
+    fr:'Suivez le parcours et sélectionnez une illustration pour en savoir plus.',
+    ru:'Следите за процессом и выбирайте элементы рисунка.',
+    ar:'تابع الرحلة واختر أحد الرسوم لمعرفة ما يحدث.'
+  };
+  const narration={
+    en:['Your device creates an identity and keeps its private keys locally.','Devices can meet when their local networks can reach each other.','A device announces its presence so nearby devices can find it.','Two devices open a protected path for communication.','Both devices check the other’s proof of identity before exchanging messages.','Devices exchange signed signals to keep their presence and group views up to date.','A chain of permissions connects the group owner to an authorized member.','The peers establish the keys needed to protect messages.','The message is locked before it travels and opened by the intended recipient.'],
+    zh:['设备创建身份，并将私钥保留在本机。','设备所在的局域网互相可达时，双方才能相遇。','设备发出附近信号，让其他设备发现自己。','两台设备建立受保护的通信路径。','双方先核验彼此的身份凭证，再交换消息。','设备交换签名信号，更新在线状态和群成员视图。','授权链将群根与获得许可的成员连接起来。','双方建立保护消息所需的密钥。','消息在传输前加密，由目标接收方解密。'],
+    es:['Tu dispositivo crea una identidad y guarda sus claves privadas localmente.','Los dispositivos se encuentran si sus redes locales son accesibles.','Un dispositivo anuncia su presencia a los vecinos.','Dos dispositivos abren una vía protegida.','Ambos verifican la identidad del otro.','Las señales firmadas actualizan la presencia y el grupo.','Una cadena de permisos conecta la raíz con el miembro autorizado.','Los pares establecen claves para proteger mensajes.','El mensaje se cifra antes del envío y lo abre su destinatario.'],
+    fr:['Votre appareil crée une identité et conserve ses clés privées localement.','Les appareils se trouvent si leurs réseaux locaux sont accessibles.','Un appareil annonce sa présence aux voisins.','Deux appareils ouvrent un canal protégé.','Chaque appareil vérifie l’identité de l’autre.','Des signaux signés actualisent la présence et le groupe.','Une chaîne d’autorisations relie la racine au membre.','Les pairs établissent des clés pour protéger les messages.','Le message est chiffré avant l’envoi et ouvert par son destinataire.'],
+    ru:['Устройство создаёт идентичность и хранит закрытые ключи локально.','Устройства находят друг друга при доступной локальной сети.','Устройство сообщает соседям о своём присутствии.','Два устройства открывают защищённый канал.','Оба устройства проверяют личность друг друга.','Подписанные сигналы обновляют присутствие и состав группы.','Цепочка разрешений связывает корень с участником.','Устройства устанавливают ключи для защиты сообщений.','Сообщение шифруется перед отправкой и открывается получателем.'],
+    ar:['ينشئ الجهاز هوية ويحفظ مفاتيحه الخاصة محلياً.','تلتقي الأجهزة عندما تكون شبكاتها المحلية متاحة.','يعلن الجهاز عن وجوده للأجهزة القريبة.','يفتح جهازان مساراً محمياً للاتصال.','يتحقق كل جهاز من هوية الآخر.','تحدث الإشارات الموقعة حالة الحضور والمجموعة.','تربط سلسلة الأذونات الجذر بالعضو المخول.','تتفق الأجهزة على مفاتيح لحماية الرسائل.','تُشفّر الرسالة قبل الإرسال ويفتحها المستلم المقصود.']
+  };
+  const referenceLabels={en:'Technical reference',zh:'技术细节',es:'Referencia técnica',fr:'Référence technique',ru:'Технические сведения',ar:'المرجع التقني'};
+  const introLabels={en:'Follow a message between two devices. Explore the journey one step at a time.',zh:'跟随一条消息在两台设备之间旅行，逐步探索通信过程。',es:'Sigue un mensaje entre dos dispositivos, paso a paso.',fr:'Suivez un message entre deux appareils, étape par étape.',ru:'Проследите путь сообщения между двумя устройствами.',ar:'تابع رحلة الرسالة بين جهازين خطوة بخطوة.'};
   const glossary = {
     device:['Device','设备','Dispositivo','Appareil','Устройство','الجهاز','Local application and its protected storage.','本机应用及其受保护的存储。'],
     vault:['Keystore','密钥库','Keystore','Keystore','Keystore','مخزن المفاتيح','Android Keystore protects vault storage. Software key operations may occur outside secure hardware.','Android Keystore 保护密钥库存储。部分算法运算可能在安全硬件外执行。'],
@@ -29,6 +55,28 @@
     derive:['Key derivation','密钥派生','Derivación','Dérivation','Вывод ключей','اشتقاق المفاتيح','HKDF derives keys with context binding. Confirmation checks that the peer derived the expected key.','HKDF 结合上下文派生密钥，确认步骤检查对端是否得到预期密钥。'],
     seal:['AES-GCM','AES-GCM','AES-GCM','AES-GCM','AES-GCM','AES-GCM','Authenticated encryption protects content and detects changes to authenticated data.','认证加密保护内容，并检测认证数据是否被修改。'],
     receipt:['Delivery state','投递状态','Estado de entrega','État de livraison','Статус доставки','حالة التسليم','A delivery acknowledgement updates message state. Online presence alone does not prove receipt.','投递回执更新消息状态，在线本身不能证明收到消息。']
+  };
+  const friendly={
+    device:['Device','设备','Dispositivo','Appareil','Устройство','الجهاز'],
+    vault:['Safe storage','安全存储','Almacén seguro','Stockage sûr','Защищённое хранилище','تخزين آمن'],
+    keys:['Identity keys','身份密钥','Claves de identidad','Clés d’identité','Ключи личности','مفاتيح الهوية'],
+    network:['Wi-Fi','Wi-Fi','Wi-Fi','Wi-Fi','Wi-Fi','Wi-Fi'],
+    udp:['Nearby signal','附近信号','Señal cercana','Signal proche','Ближний сигнал','إشارة قريبة'],
+    shell:['Protected signal','信号封装','Señal protegida','Signal protégé','Защита сигнала','إشارة محمية'],
+    quic:['Secure link','加密连接','Enlace seguro','Lien sécurisé','Защищённый канал','رابط آمن'],
+    fingerprint:['Link fingerprint','连接指纹','Huella del enlace','Empreinte du lien','Отпечаток канала','بصمة الرابط'],
+    initiator:['Device A','设备 A','Equipo A','Appareil A','Устройство A','الجهاز A'],
+    verify:['Check identity','核验身份','Verificar identidad','Vérifier l’identité','Проверка личности','فحص الهوية'],
+    responder:['Device B','设备 B','Equipo B','Appareil B','Устройство B','الجهاز B'],
+    heartbeat:['Presence','在线信号','Presencia','Présence','Присутствие','الحضور'],
+    group:['Group view','群成员视图','Grupo','Groupe','Группа','المجموعة'],
+    root:['Group root','群根','Raíz del grupo','Racine du groupe','Корень группы','جذر المجموعة'],
+    grant:['Permission','授权','Permiso','Autorisation','Разрешение','التفويض'],
+    member:['Member','成员','Miembro','Membre','Участник','العضو'],
+    kem:['Key exchange','密钥交换','Intercambio de claves','Échange de clés','Обмен ключами','تبادل المفاتيح'],
+    derive:['Session key','会话密钥','Clave de sesión','Clé de session','Ключ сеанса','مفتاح الجلسة'],
+    seal:['Lock message','加密消息','Cifrar mensaje','Chiffrer le message','Шифрование','تشفير الرسالة'],
+    receipt:['Delivery','送达','Entrega','Livraison','Доставка','التسليم']
   };
   const scenes = [
     ['device','vault','keys'],['device','network','udp'],['device','shell','udp'],
@@ -81,54 +129,128 @@
     if(text!==undefined)n.textContent=text;
     return n;
   }
-  function label(key){return glossary[key][['en','zh','es','fr','ru','ar'].indexOf(lang)] || glossary[key][0]}
+  function label(key){return (friendly[key] || glossary[key])[['en','zh','es','fr','ru','ar'].indexOf(lang)] || glossary[key][0]}
   function inspect(i) {
     selected=i;
     $('lab-events').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed','false'));
     const key=scenes[stage][i], item=glossary[key];
     $('inspect-title').textContent=label(key);
-    $('inspect-body').textContent=lang==='zh'?item[7]:lang==='en'?item[6]:cryptoCopy[lang].steps[stage][1];
+    $('inspect-body').textContent=lang==='en'?item[6]:lang==='zh'?item[7]:narration[lang][stage];
     svg.querySelectorAll('.lab-node').forEach((n,j)=>{n.classList.toggle('selected',j===i);n.setAttribute('aria-pressed',String(j===i))});
   }
   function scene() {
     svg.replaceChildren();
-    const vertical=narrow.matches;
-    const width=vertical?340:760, height=vertical?430:300;
+    const vertical=narrow.matches, width=vertical?400:760, height=vertical?530:350;
     svg.setAttribute('viewBox','0 0 '+width+' '+height);
-    const defs=el('defs'), grid=el('pattern',{id:'lab-grid',width:24,height:24,patternUnits:'userSpaceOnUse'});
-    grid.append(el('circle',{cx:2,cy:2,r:1,fill:'#517b90',opacity:'.45'}));defs.append(grid);svg.append(defs);
-    svg.append(el('rect',{width,height,fill:'url(#lab-grid)'}));
-    const points=vertical?[[170,72],[170,215],[170,358]]:[[125,142],[380,142],[635,142]];
-    for(let i=0;i<2;i++){
-      const x=vertical?170:points[i][0]+85, y=vertical?points[i][1]+55:142;
-      const ex=vertical?170:points[i+1][0]-85, ey=vertical?points[i+1][1]-55:142;
-      const path='M '+x+' '+y+' L '+ex+' '+ey;
-      svg.append(el('path',{d:path,class:'lab-wire'}));
-      svg.append(el('path',{d:vertical?'M '+(ex-5)+' '+(ey-7)+' l 5 7 5 -7':'M '+(ex-7)+' '+(ey-5)+' l 7 5 -7 5',stroke:'#76e1d1','stroke-width':2,fill:'none'}));
+    const defs=el('defs');
+    const gradient=el('linearGradient',{id:'lab-surface',x1:'0',y1:'0',x2:'1',y2:'1'});
+    gradient.append(el('stop',{offset:'0%','stop-color':'#28516a'}),el('stop',{offset:'100%','stop-color':'#142b44'}));
+    const grid=el('pattern',{id:'lab-grid',width:26,height:26,patternUnits:'userSpaceOnUse'});
+    grid.append(el('circle',{cx:2,cy:2,r:1,fill:'#7197a7',opacity:'.32'}));
+    defs.append(gradient,grid);svg.append(defs,el('rect',{width,height,fill:'url(#lab-grid)'}));
+    const points=vertical?[[200,85],[200,265],[200,445]]:[[125,165],[380,165],[635,165]];
+    const accent=['#76e1d1','#83b8ff','#76e1d1'][stage%3];
+    const center=points[1];
+    // Soft, concentric fields suggest proximity and the invisible network.
+    if([1,2,5,7].includes(stage)){
+      for(let r of (vertical?[62,82,103]:[70,100,132])){
+        const ring=el('circle',{cx:center[0],cy:center[1],r,fill:'none',stroke:accent,'stroke-width':1,opacity:'.20',class:'lab-field'});
+        svg.append(ring);
+      }
+    }
+    if(!vertical){
+      const art=el('g',{fill:'none',stroke:accent,'stroke-width':1.5,opacity:'.38','pointer-events':'none'});
+      if(stage===0){
+        for(let x=340;x<=420;x+=16){
+          art.append(el('path',{d:'M '+x+' 92 v 14 M '+x+' 224 v 14'}));
+        }
+      }else if(stage===1 || stage===2){
+        for(const x of [125,635]){
+          art.append(el('path',{d:'M '+(x-48)+' 102 q 48 -42 96 0 M '+(x-34)+' 112 q 34 -29 68 0 M '+(x-20)+' 121 q 20 -16 40 0'}));
+        }
+      }else if(stage===3){
+        for(const offset of [0,13,26]){
+          art.append(el('path',{d:'M 170 '+(119-offset)+' Q 380 '+(55-offset)+' 590 '+(119-offset)}));
+          art.append(el('path',{d:'M 170 '+(230+offset)+' Q 380 '+(294+offset)+' 590 '+(230+offset)}));
+        }
+      }else if(stage===4){
+        art.append(el('path',{d:'M 205 91 Q 380 38 555 91 M 555 250 Q 380 305 205 250','stroke-dasharray':'4 5'}));
+        art.append(el('path',{d:'M 546 82 l 9 9 -12 2 M 214 242 l -9 8 12 2'}));
+      }else if(stage===5){
+        art.append(el('path',{d:'M 195 72 h 70 l 12 -14 14 30 13 -20 h 120 l 12 -14 14 30 13 -20 h 100'}));
+      }else if(stage===7){
+        art.append(el('path',{d:'M 202 98 Q 380 35 558 98 M 558 250 Q 380 315 202 250','stroke-dasharray':'4 6'}));
+      }else if(stage===8){
+        art.append(el('path',{d:'M 210 83 Q 380 42 550 83 M 210 252 Q 380 290 550 252','stroke-dasharray':'3 8'}));
+      }
+      svg.append(art);
+    }
+    function route(path,delay,reverse=false){
+      svg.append(el('path',{d:path,fill:'none',stroke:'#527e94','stroke-width':2,'stroke-dasharray':'5 7'}));
       if(!reduced.matches){
-        const dot=el('circle',{r:4,class:'lab-packet'});
-        dot.append(el('animateMotion',{dur:'1.7s',begin:(i*.6)+'s',repeatCount:'indefinite',path}));
+        const dot=el('g',{class:'lab-packet'});
+        if(stage===8 || stage===4 || stage===7){
+          dot.append(el('rect',{x:-10,y:-7,width:20,height:14,rx:3,fill:accent}));
+          dot.append(el('path',{d:'M -8 -4 L 0 2 L 8 -4',fill:'none',stroke:'#173654','stroke-width':1.5}));
+        }else dot.append(el('circle',{r:5,fill:accent}));
+        dot.append(el('animateMotion',{dur:'2.4s',begin:delay+'s',repeatCount:'indefinite',path,keyPoints:reverse?'1;0':'0;1',keyTimes:'0;1',calcMode:'linear'}));
         svg.append(dot);
       }
     }
+    if(vertical){
+      route('M 200 144 L 200 205',0);
+      route('M 200 324 L 200 384',.8);
+    }else{
+      route('M 187 165 Q 258 120 318 165',0);
+      route('M 442 165 Q 510 210 573 165',.8);
+      if([4,7,8].includes(stage)){
+        route('M 573 195 Q 510 245 442 195',1.2,true);
+        route('M 318 195 Q 258 145 187 195',1.6,true);
+      }
+    }
+    if(stage===6 && !vertical){
+      // Interlocking rings represent the signed chain of grants.
+      for(const x of [220,260,500,540]){
+        svg.append(el('ellipse',{cx:x,cy:105,rx:18,ry:9,transform:'rotate(-28 '+x+' 105)',fill:'none',stroke:accent,opacity:'.65','stroke-width':2}));
+      }
+    }
+    const phoneKeys=['device','initiator','responder','member'];
     scenes[stage].forEach((key,i)=>{
-      const g=el('g',{class:'lab-node',transform:'translate('+points[i][0]+' '+points[i][1]+')',role:'button',tabindex:'0','aria-label':label(key)});
-      g.append(el('rect',{x:-85,y:vertical?-55:-67,width:170,height:vertical?110:134,rx:20,class:'node-box'}));
-      const icon=el('g',{transform:vertical?'translate(-16 -45) scale(.88)':'translate(-19 -49) scale(1.05)',stroke:'#76e1d1','stroke-width':2,fill:'none','stroke-linecap':'round','stroke-linejoin':'round'});
+      const [x,y]=points[i], isPhone=phoneKeys.includes(key);
+      const g=el('g',{class:'lab-node',transform:'translate('+x+' '+y+')',role:'button',tabindex:'0','aria-label':label(key)});
+      if(isPhone){
+        g.append(el('rect',{x:-38,y:-66,width:76,height:112,rx:15,fill:'url(#lab-surface)',stroke:'#82b6ce','stroke-width':2,class:'node-box'}));
+        g.append(el('rect',{x:-30,y:-54,width:60,height:85,rx:9,fill:'#10233b'}));
+        g.append(el('rect',{x:-11,y:-60,width:22,height:3,rx:2,fill:'#86b5c8'}));
+        g.append(el('rect',{x:-9,y:37,width:18,height:3,rx:2,fill:'#76e1d1'}));
+        if(stage===8){
+          g.append(el('rect',{x:-24,y:5,width:41,height:10,rx:5,fill:'#4c9eaa'}));
+          g.append(el('rect',{x:-19,y:18,width:43,height:7,rx:3,fill:'#50728a'}));
+        }else{
+          g.append(el('circle',{cx:0,cy:8,r:9,fill:'#254b61',stroke:'#76e1d1','stroke-width':1}));
+          g.append(el('path',{d:'M -4 8 l 3 3 5 -6',fill:'none',stroke:'#76e1d1','stroke-width':1.5}));
+        }
+      }else{
+        g.append(el('circle',{cx:0,cy:-9,r:47,fill:'url(#lab-surface)',stroke:'#6097ac','stroke-width':1.5,class:'node-box'}));
+        g.append(el('circle',{cx:0,cy:-9,r:39,fill:'none',stroke:'#76e1d1',opacity:'.22'}));
+      }
+      const icon=el('g',{transform:isPhone?'translate(-16 -30) scale(.9)':'translate(-19 -28) scale(1.08)',stroke:accent,'stroke-width':2,fill:'none','stroke-linecap':'round','stroke-linejoin':'round'});
       const fragment=new DOMParser().parseFromString('<svg xmlns="'+ns+'">'+icons[key]+'</svg>','image/svg+xml');
       Array.from(fragment.documentElement.children).forEach(n=>icon.append(document.importNode(n,true)));
       g.append(icon);
-      const name=label(key);
-      const words=name.split(' ');let lines=[name];
-      if(name.length>17 && words.length>1){const mid=Math.ceil(words.length/2);lines=[words.slice(0,mid).join(' '),words.slice(mid).join(' ')]}
-      const t=el('text',{class:'lab-svg-label',y:vertical?(lines.length>1?0:13):(lines.length>1?13:22)});
-      lines.forEach((line,j)=>t.append(el('tspan',{x:0,dy:j?19:0},line)));
-      g.append(t,el('text',{class:'lab-svg-small',x:0,y:vertical?44:53},String(i+1).padStart(2,'0')));
+      const name=label(key), words=name.split(' ');
+      let lines=[name];
+      if(name.length>18 && words.length>1){const mid=Math.ceil(words.length/2);lines=[words.slice(0,mid).join(' '),words.slice(mid).join(' ')]}
+      const t=el('text',{class:'lab-svg-label',y:isPhone?63:58});
+      lines.forEach((line,j)=>t.append(el('tspan',{x:0,dy:j?18:0},line)));
+      g.append(t);
       g.addEventListener('click',()=>inspect(i));
       g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();inspect(i)}});
       svg.append(g);
     });
     inspect(selected);
+    $('inspect-title').textContent=stories[lang][stage];
+    $('inspect-body').textContent=narration[lang][stage];
     svg.setCurrentTime?.(0);
     svg.unpauseAnimations?.();
   }
@@ -161,16 +283,19 @@
     $('lab-replay').textContent='↻ '+u[4];
     $('lab-prev').setAttribute('aria-label',u[5]);$('lab-next').setAttribute('aria-label',u[6]);
     $('lab-count').textContent=String(stage+1).padStart(2,'0')+' / 09';
-    $('lab-caption').textContent=cryptoCopy[lang].steps[stage][0]+' · '+u[7];
+    $('lab-caption').textContent=storiesIntro[lang];
+    $('hero-story').textContent=introLabels[lang];
+    $('reference-label').textContent=referenceLabels[lang];
+    $('lab-title').textContent=stories[lang][stage];
     $('lab-prev').disabled=stage===0;$('lab-next').disabled=stage===8;
     $('lab-progress').replaceChildren();
     scenes.forEach((_,i)=>{
-      const b=document.createElement('button');b.type='button';b.textContent=String(i+1).padStart(2,'0');
-      b.setAttribute('aria-label',cryptoCopy[lang].steps[i][0]);
+      const b=document.createElement('button');b.type='button';b.textContent=stories[lang][i];
+      b.setAttribute('aria-label',stories[lang][i]);
       if(i===stage)b.setAttribute('aria-current','step');
       b.addEventListener('click',()=>go(i));$('lab-progress').append(b);
     });
-    renderEvents();scene();
+    scene();
   }
   function stop(){playing=false;clearInterval(timer);timer=null}
   function go(i){stop();stage=Math.max(0,Math.min(8,i));selected=0;render()}
